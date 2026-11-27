@@ -1,10 +1,10 @@
 # Stephan Naro
 
-I’m a software developer with experience spanning mainframe COBOL, desktop applications, web development, and Arduino projects. I enjoy learning new technologies, improving existing software, and validating changes with tests and working results. I also use AI tools as part of my development workflow.
+I’m a software developer with experience spanning mainframe COBOL, desktop applications, web development, and Arduino projects. I enjoy learning new technologies, improving existing software, and validating changes with tests and working results, but especially gleaning the impact of changes. I also use AI tools as part of my development workflow.
 
 ## Skills
 
-- **Languages:** COBOL (six years on a mainframe), PHP, C++, Python, Arduino C, Pascal
+- **Languages:** COBOL (six years on a mainframe), PHP, C++, Python, Arduino C, Pascal, bash scripting
 - **Development:** Qt 6, HTML/CSS, REST APIs, MVC, desktop and embedded applications
 - **Databases:** MySQL/MariaDB, SQLite
 - **Platforms and tools:** DOS, Windows, Linux, IBM mainframe, Git, GitHub

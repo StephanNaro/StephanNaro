@@ -1,6 +1,6 @@
 # Stephan Naro
 
-I’m a software developer with experience spanning mainframe COBOL, desktop applications, web development, and Arduino projects. I enjoy learning new technologies, improving existing software, and validating changes with tests and working results, but especially gleaning the impact of changes. I also use AI tools as part of my development workflow.
+I’m a software developer with experience spanning mainframe COBOL, desktop applications, web development, and Arduino projects. I enjoy learning new technologies, improving existing software, and validating changes with tests and working results. I also use AI tools as part of my development workflow.
 
 ## Skills
 
@@ -9,10 +9,17 @@ I’m a software developer with experience spanning mainframe COBOL, desktop app
 - **Databases:** MySQL/MariaDB, SQLite
 - **Platforms and tools:** DOS, Windows, Linux, IBM mainframe, Git, GitHub
 
-## Projects
+## Select Projects
+
+### Published
 
 - [**fitAide**](https://github.com/StephanNaro/fitAide) — A C++ desktop exercise tracker that I use regularly.
 - [**AsyncIOdemo**](https://github.com/StephanNaro/AsyncIOdemo) — Demonstrates communication between an Arduino and a desktop application using Arduino C, a Python GUI, and a custom protocol.
+- [**doc-ai-demo**](https://github.com/StephanNaro/doc-ai-demo) - Integration of AI in document-handling.
+
+### Unpublished
+
+- **vmAide** - Launcher (Windows / Linux) and provisioner (Linux) scripts for Virtual Machines.
 - **dietAide** — A PHP-based web nutrition tracker using a database and REST APIs; I use it daily.
 - **Quine–McCluskey algorithm** — A Pascal project completed as a student assignment.
 

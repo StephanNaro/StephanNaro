@@ -17,7 +17,7 @@ I’m a software developer with experience spanning mainframe COBOL, desktop app
 - [**AsyncIOdemo**](https://github.com/StephanNaro/AsyncIOdemo) — Demonstrates communication between an Arduino and a desktop application using Arduino C, a Python GUI, and a custom protocol.
 - [**doc-ai-demo**](https://github.com/StephanNaro/doc-ai-demo) — Integration of AI in document-handling.
 
-### Unpublished
+### Unpublished / Incomplete
 
 - **osAide** — On Windows or Linux: create and launch Virtual Machines; On Linux: provision hosts and guests, and align data between a guest and its host.
 - **dietAide** — A PHP-based web nutrition tracker using a database and REST APIs; I use it daily.

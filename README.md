@@ -19,7 +19,7 @@ I’m a software developer with experience spanning mainframe COBOL, desktop app
 
 ### Unpublished / Incomplete
 
-- **osAide** — On Windows or Linux: create and launch Virtual Machines; On Linux: provision hosts and guests, and align data between a guest and its host.
+- **Hydra** — On Windows or Linux: create and launch Virtual Machines; On Linux: provision hosts and guests, and align data between a guest and its host.
 - **dietAide** — A PHP-based web nutrition tracker using a database and REST APIs; I use it daily.
 - **Quine–McCluskey algorithm** — A Pascal project completed as a student assignment.
 
